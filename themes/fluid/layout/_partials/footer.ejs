@@ -1,0 +1,42 @@
+<div class="footer-inner">
+  <% if (site.data.footer && site.data.footer.enable !== false) { %>
+    <div class="footer-content">
+      <% if (site.data.footer.content) { %>
+        <%- site.data.footer.content %>
+      <% } %>
+      
+      <% if (site.data.footer.links && site.data.footer.links.length > 0) { %>
+        <div class="footer-links" style="margin-top: 10px;">
+          <% site.data.footer.links.forEach(function(link) { %>
+            <a href="<%= link.url %>" target="_blank" rel="noopener noreferrer" style="margin: 0 10px; color: inherit; text-decoration: none;">
+              <% if (link.icon) { %>
+                <i class="<%= link.icon %>"></i>
+              <% } %>
+              <%= link.text %>
+            </a>
+          <% }) %>
+        </div>
+      <% } %>
+      
+      <% if (site.data.footer.custom_html) { %>
+        <div class="footer-custom-html" style="margin-top: 10px;">
+          <%- site.data.footer.custom_html %>
+        </div>
+      <% } %>
+    </div>
+  <% } else { %>
+    <% if (theme.footer.content) { %>
+      <div class="footer-content">
+        <%- theme.footer.content %>
+      </div>
+    <% } %>
+  <% } %>
+  
+  <% if (theme.footer.statistics.enable) { %>
+    <%- partial('_partials/footer/statistics.ejs') %>
+  <% } %>
+  <% if(theme.footer.beian.enable) { %>
+    <!-- 备案信息 ICP for China -->
+    <%- partial('_partials/footer/beian.ejs') %>
+  <% } %>
+</div>

@@ -1,0 +1,97 @@
+# --------------------------------------
+# Hexo Fluid Theme Configuration
+# --------------------------------------
+
+# 網頁標題與導航欄
+navbar:
+  blog_title: "My Creative Space"
+  # 導航選單配置 (解決功能不可用)
+  menu:
+    - { key: "home", link: "/", icon: "iconfont icon-home-fill" }
+    - { key: "archive", link: "/archives/", icon: "iconfont icon-archive-fill" }
+    - { key: "category", link: "/categories/", icon: "iconfont icon-category-fill" }
+    - { key: "tag", link: "/tags/", icon: "iconfont icon-tags-fill" }
+    - { key: "about", link: "/about/", icon: "iconfont icon-user-fill" }
+  # 導航欄毛玻璃效果
+  ground_glass:
+    enable: true
+    px: 20
+    alpha: 0.7
+
+# 搜尋功能
+search:
+  enable: true
+  type: local
+  path: /search.xml
+
+# 首頁設定
+index:
+  slogan:
+    enable: true
+    text: ["歡迎來到我的數位花園", "代碼、詩意與生活的交匯", "讓每一行文字都充滿美感"]
+    type_speed: 70
+    loop: true
+  banner_img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80"
+  banner_img_height: 80 # 縮小高度讓內容更集中，解決版面推擠
+  post_url_target: _self
+  post_meta:
+    date: true
+    category: true
+    tag: true
+
+# 文章頁面
+post:
+  banner_img: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80"
+  banner_img_height: 60
+  slogan:
+    enable: true
+  image_zoom:
+    enable: true
+    img_size: "80%"
+  code:
+    copy_btn: true
+    highlight:
+      enable: true
+      lib: "highlightjs"
+      bg_color: true
+
+# 關於頁面設定
+about:
+  enable: true
+  banner_img: "https://images.unsplash.com/photo-1493246507139-91e8bef99c02?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80"
+  banner_img_height: 60
+  slogan:
+    enable: true
+    text: "一位熱愛技術的開發者"
+  avatar: "/img/avatar.png" # 預設頭像
+  name: "Your Name"
+  intro: "這裡可以寫您的個人簡介"
+
+# 深色模式
+dark_mode:
+  enable: true
+  default: auto
+
+# 視覺美化與特效注入 (移除不穩定的 canvas-nest)
+custom_head: []
+
+custom_js: []
+
+custom_html: []
+
+# 網頁捲軸美化
+scrollbar:
+  enable: true
+
+# 頁面加載進度條
+nprogress:
+  enable: true
+
+# 視覺美化
+beautify:
+  enable: true
+  font_family: "Noto Sans TC, sans-serif"
+
+# 移除右下角的圖示 (回到頂端按鈕)
+scroll_top_arrow:
+  enable: false

@@ -1,0 +1,83 @@
+<script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'zh-TW', 
+    includedLanguages: 'en,ja,zh-TW,zh-CN',
+    autoDisplay: false
+  }, 'google_translate_element');
+}
+
+/**
+ * 手動觸發翻譯邏輯
+ * 透過設定 Google 翻譯的 Cookie 來實現
+ */
+function translatePage(lang) {
+  var value = '/zh-TW/' + lang;
+  document.cookie = "googtrans=" + value + "; path=/";
+  document.cookie = "googtrans=" + value + "; domain=" + document.domain + "; path=/";
+  location.reload();
+}
+</script>
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<style>
+/* --- 隱藏所有 Google 翻譯的原始 UI --- */
+.goog-te-banner-frame.skiptranslate, 
+.goog-te-banner-frame,
+#goog-gt-tt, 
+.goog-te-balloon-frame,
+iframe.skiptranslate,
+#google_translate_element { 
+  display: none !important; 
+}
+
+body { 
+  top: 0px !important; 
+}
+
+/* --- 美化下拉選單 --- */
+.navbar-nav .dropdown-menu {
+  background-color: var(--board-bg-color);
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  padding: 10px 0;
+  min-width: 140px;
+}
+
+.dropdown-item {
+  color: var(--text-color);
+  padding: 8px 20px;
+  font-size: 0.95rem;
+  transition: background-color 0.2s;
+}
+
+.dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--text-color);
+}
+
+.dropdown-toggle::after {
+  display: none !important; /* 隱藏預設倒三角形 */
+}
+
+/* 導航欄圖示與文字垂直居中 */
+.nav-link i {
+  margin-right: 4px;
+  font-size: 1.1rem;
+  vertical-align: middle;
+}
+
+/* 手機版適配 */
+@media (max-width: 991.98px) {
+  .navbar-nav .dropdown-menu {
+    background-color: transparent;
+    box-shadow: none;
+    padding-left: 1.5rem;
+  }
+  .dropdown-item {
+    color: rgba(255, 255, 255, 0.7);
+    padding: 10px 0;
+  }
+}
+</style>

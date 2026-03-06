@@ -1,0 +1,9 @@
+{
+  "enable": true,
+  "content": "© 2026 My Creative Space | Power by Hexo & Fluid",
+  "links": [
+    { "text": "GitHub", "url": "https://yhw.tw/home?no_audio=1", "icon": "iconfont icon-github-fill" },
+    { "text": "Twitter", "url": "https://yhw.tw/home?no_audio=1", "icon": "iconfont icon-twitter-fill" }
+  ],
+  "custom_html": "<p>&copy; 2026 Denny</p>"
+}
